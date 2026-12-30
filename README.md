@@ -3,6 +3,7 @@
 Code, plans, raw results and manuscript for *What changing the cache policy of a running system costs: latency spikes and
 out-of-memory kills in Linux, stale metadata in Redis and Valkey*.
 Archived at https://doi.org/10.5281/zenodo.25613447 (always the latest version).
+Version 2, with R16 to R20: https://doi.org/10.5281/zenodo.25801715, made from commit `c8f482b8`.
 
 The study continued after that manuscript: R16 to R20 (30 December 2026) develop and test a handover layer for Redis and Valkey, compare it with
 the fix proposed in Redis pull request 15479, and test a policy selector on top of it.
