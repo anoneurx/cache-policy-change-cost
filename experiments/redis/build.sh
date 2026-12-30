@@ -32,7 +32,7 @@ rm -rf "$dest"
 mkdir -p "$dest"
 tar -xzf "$TARBALL" -C "$dest" --strip-components=1
 
-if [[ "$variant" == patched* || "$variant" == valkey-patched* ]]; then
+if [[ "$variant" == patched* || "$variant" == prfix || "$variant" == valkey-patched* ]]; then
     diff=${DIFF_ABS:?patched build needs a diff file}
     patch -d "$dest" -p1 --forward < "$diff"
     sha256sum "$diff" | cut -d' ' -f1 > "$dest/PATCH_SHA256"

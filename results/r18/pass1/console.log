@@ -1,0 +1,258 @@
+c[?7l[2J[0mSeaBIOS (version 1.17.0-debian-1.17.0-1)
+Booting from ROM...
+Probing EDD (edd=off to disable)... oc[?7l[2JKERNEL 7.1.5+kali-amd64 thp=[always] madvise never
+CELL mib=0 ra=128 cached=7884
+RES mode=folios folios=2460 pages=2460 o0=2460
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.000743
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.000476
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.000861
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.001995
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.000711
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.000462
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.000539
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.000736
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.000516
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.000544
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.000498
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.000713
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.000908
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.000467
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.000747
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.000458
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.000759
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.000668
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.000444
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.000462
+RES mode=folios folios=2449 pages=2449 o0=2449
+CELL mib=4096 ra=128 cached=4202228
+RES mode=folios folios=35512 pages=1051071 o0=2719 o2=32 o4=8 o5=32753
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.003879
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.004954
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.007426
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.003182
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.003662
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.004591
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.004608
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.004469
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.004503
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.003928
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.004654
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.003663
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.003790
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.004461
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.005993
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.005139
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.003665
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.005177
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.004199
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.003930
+RES mode=folios folios=35515 pages=1051074 o0=2722 o2=32 o4=8 o5=32753
+CELL mib=256 ra=128 cached=270084
+RES mode=folios folios=4760 pages=68030 o0=2686 o2=32 o4=8 o5=2034
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.000961
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.001067
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.000934
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.000925
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.001233
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.000678
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.000770
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.001038
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.000764
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.001322
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.001977
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.000875
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.001010
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.000851
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.000884
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.000959
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.000737
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.001051
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.002281
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.000844
+RES mode=folios folios=4758 pages=68028 o0=2684 o2=32 o4=8 o5=2034
+CELL mib=1024 ra=128 cached=1056132
+RES mode=folios folios=10904 pages=264638 o0=2686 o2=32 o4=8 o5=8178
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.002417
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.001577
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.001434
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.001424
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.001367
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.001575
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.001479
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.003110
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.001231
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.002697
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.001215
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.001977
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.001363
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.001843
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.001959
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.001664
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.001592
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.001737
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.001117
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.001602
+RES mode=folios folios=10919 pages=264653 o0=2701 o2=32 o4=8 o5=8178
+CELL mib=512 ra=0 cached=532104
+RES mode=folios folios=133509 pages=133509 o0=133509
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.011876
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.009743
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.010412
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.010480
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.011742
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.012031
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.013745
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.011196
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.010806
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.011151
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.011722
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.011647
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.009416
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.011066
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.011069
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.011175
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.009968
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.009460
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.011374
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.011957
+RES mode=folios folios=133514 pages=133514 o0=133514
+CELL mib=2048 ra=128 cached=2104964
+RES mode=folios folios=19096 pages=526782 o0=2686 o2=32 o4=8 o5=16370
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.002726
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.003601
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.002198
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.004190
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.002087
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.004012
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.001976
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.002278
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.001831
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.002136
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.001793
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.004176
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.002070
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.001747
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.004261
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.002014
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.001799
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.004170
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.001703
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.004159
+RES mode=folios folios=19102 pages=526788 o0=2692 o2=32 o4=8 o5=16370
+CELL mib=4096 ra=0 cached=4201940
+RES mode=folios folios=1051036 pages=1051036 o0=1051036
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.070020
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.072099
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.077426
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.069043
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.078613
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.098663
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.069409
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.095533
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.069546
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.072500
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.068722
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.072983
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.087065
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.072190
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.101886
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.081894
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.089676
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.072873
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.065968
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.079953
+RES mode=folios folios=1051040 pages=1051040 o0=1051040
+CELL mib=1024 ra=0 cached=1056284
+RES mode=folios folios=264553 pages=264553 o0=264553
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.045720
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.019842
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.036723
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.035806
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.021720
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.020054
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.018259
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.017734
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.044872
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.039695
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.020110
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.020052
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.017999
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.017740
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.018418
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.017926
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.037880
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.020388
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.045465
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.018009
+RES mode=folios folios=264572 pages=264572 o0=264572
+CELL mib=2048 ra=0 cached=2104808
+RES mode=folios folios=526717 pages=526717 o0=526717
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.055927
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.039953
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.038468
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.044147
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.036390
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.037658
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.037069
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.038443
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.041510
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.037335
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.037356
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.038729
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.035618
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.037773
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.035619
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.037220
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.037541
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.037430
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.036543
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.037409
+RES mode=folios folios=526738 pages=526738 o0=526738
+CELL mib=256 ra=0 cached=269792
+RES mode=folios folios=67969 pages=67969 o0=67969
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.011474
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.012691
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.005882
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.012125
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.005971
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.007455
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.006151
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.004628
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.004853
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.004574
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.004800
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.004897
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.005061
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.007910
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.007906
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.005204
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.005814
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.007829
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.005639
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.006311
+RES mode=folios folios=67971 pages=67971 o0=67971
+CELL mib=512 ra=128 cached=532100
+RES mode=folios folios=6808 pages=133566 o0=2686 o2=32 o4=8 o5=4082
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.001089
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.000873
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.001096
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.000854
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.000762
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.000839
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.001938
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.000930
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.000760
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.001090
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.001490
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.001136
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.000862
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.000765
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.001390
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.000803
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.001227
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.000955
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.000872
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.001511
+RES mode=folios folios=6817 pages=133575 o0=2695 o2=32 o4=8 o5=4082
+ALLDONE
+[   65.990891] reboot: Power down

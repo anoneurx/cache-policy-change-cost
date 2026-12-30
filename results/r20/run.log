@@ -1,0 +1,399 @@
+cell ['tencent_7109', 0.1, 15598, 6776771, 15750]
+cell ['tencent_7109', 0.3, 46795, 18848014, 46756]
+cell ['tencent_9312', 0.1, 14165, 6222292, 14267]
+cell ['tencent_9312', 0.3, 42495, 17184189, 42327]
+cell ['tencent_13956', 0.1, 13424, 5935572, 13518]
+cell ['tencent_13956', 0.3, 40272, 16324030, 40040]
+cell ['tencent_16066', 0.1, 21062, 8890990, 21025]
+cell ['tencent_16066', 0.3, 63186, 25190282, 63603]
+cell ['tencent_23257', 0.1, 16325, 6985717, 16317]
+cell ['tencent_23257', 0.3, 48976, 19691921, 48980]
+cell ['tencent_12507', 0.1, 8067, 3824063, 8062]
+cell ['tencent_12507', 0.3, 24203, 10106356, 24262]
+cell ['tencent_22852', 0.1, 19020, 8100866, 18872]
+cell ['tencent_22852', 0.3, 57062, 22820686, 57306]
+cell ['tencent_8155', 0.1, 14310, 6278398, 14408]
+cell ['tencent_8155', 0.3, 42931, 17352893, 42783]
+cell ['tencent_9227', 0.1, 5671, 2935658, 5696]
+cell ['tencent_9227', 0.3, 17014, 7324673, 16853]
+cell ['tencent_13223', 0.1, 17925, 7747593, 17985]
+cell ['tencent_13223', 0.3, 53777, 21549601, 53944]
+cell ['tencent_19056', 0.1, 10371, 4754257, 10302]
+cell ['tencent_19056', 0.3, 31113, 12780083, 31372]
+cell ['tencent_4937', 0.1, 18911, 8058690, 18790]
+cell ['tencent_4937', 0.3, 56733, 22693384, 56969]
+cell ['tencent_17810', 0.1, 11805, 5309123, 11847]
+cell ['tencent_17810', 0.3, 35417, 14445456, 35094]
+cell ['tencent_16688', 0.1, 12080, 5415530, 12129]
+cell ['tencent_16688', 0.3, 36240, 14763904, 35881]
+cell ['tencent_8761', 0.1, 4074, 2290636, 4070]
+cell ['tencent_8761', 0.3, 12223, 5470862, 12273]
+cell ['tencent_15653', 0.1, 12060, 5407792, 12108]
+cell ['tencent_15653', 0.3, 36180, 14882306, 36202]
+cell ['tencent_2605', 0.1, 15140, 6599555, 15256]
+cell ['tencent_2605', 0.3, 45420, 18315977, 45328]
+cell ['tencent_23944', 0.1, 100, 806349, 100]
+cell ['tencent_23944', 0.3, 100, 806349, 100]
+cell ['tencent_9046', 0.1, 34772, 14353364, 34831]
+cell ['tencent_9046', 0.3, 104316, 41104959, 104537]
+cell ['tencent_7400', 0.1, 7456, 3593449, 7452]
+cell ['tencent_7400', 0.3, 22370, 9397102, 22371]
+cell ['tencent_19618', 0.1, 13888, 6115111, 13919]
+cell ['tencent_19618', 0.3, 41664, 16862645, 41462]
+cell ['tencent_21371', 0.1, 13962, 6143744, 14073]
+cell ['tencent_21371', 0.3, 41886, 16948545, 41713]
+cell ['tencent_23322', 0.1, 12499, 5577657, 12545]
+cell ['tencent_23322', 0.3, 37497, 15250283, 37166]
+cell ['tencent_4980', 0.1, 11763, 5292872, 11803]
+cell ['tencent_4980', 0.3, 35291, 14546446, 35297]
+cell ['tencent_18141', 0.1, 3126, 1950905, 3123]
+cell ['tencent_18141', 0.3, 9378, 4370029, 9328]
+cell ['alibaba_180', 0.1, 6838, 3387212, 6902]
+cell ['alibaba_180', 0.3, 20516, 8679722, 20463]
+cell ['alibaba_58', 0.1, 30344, 12482529, 30542]
+cell ['alibaba_58', 0.3, 91033, 35965288, 90866]
+cell ['alibaba_346', 0.1, 4646, 2539048, 4641]
+cell ['alibaba_346', 0.3, 13938, 6134457, 13971]
+cell ['alibaba_165', 0.1, 19160, 8155037, 19000]
+cell ['alibaba_165', 0.3, 57480, 22982425, 57733]
+cell ['alibaba_545', 0.1, 7422, 3581841, 7420]
+cell ['alibaba_545', 0.3, 22268, 9357634, 22209]
+cell ['alibaba_729', 0.1, 3696, 2144761, 3692]
+cell ['alibaba_729', 0.3, 11089, 5032077, 11107]
+cell ['alibaba_753', 0.1, 19795, 8400742, 19722]
+cell ['alibaba_753', 0.3, 59385, 23719538, 59721]
+cell ['alibaba_714', 0.1, 16744, 7220200, 16872]
+cell ['alibaba_714', 0.3, 50233, 20178300, 50279]
+cell ['alibaba_496', 0.1, 9375, 4368869, 9339]
+cell ['alibaba_496', 0.3, 28127, 11624692, 28229]
+cell ['alibaba_127', 0.1, 10065, 4635854, 10048]
+cell ['alibaba_127', 0.3, 30195, 12424876, 30408]
+cell ['alibaba_686', 0.1, 9252, 4321275, 9211]
+cell ['alibaba_686', 0.3, 27756, 11481139, 27902]
+cell ['alibaba_558', 0.1, 10603, 4844026, 10604]
+cell ['alibaba_558', 0.3, 31811, 13050165, 32091]
+cell ['alibaba_329', 0.1, 12285, 5494852, 12342]
+cell ['alibaba_329', 0.3, 36855, 15001870, 36513]
+cell ['alibaba_503', 0.1, 12148, 5441842, 12201]
+cell ['alibaba_503', 0.3, 36445, 14843226, 36128]
+cell ['alibaba_295', 0.1, 11384, 5146223, 11413]
+cell ['alibaba_295', 0.3, 34152, 14121590, 34222]
+cell ['alibaba_613', 0.1, 10999, 4997253, 10949]
+cell ['alibaba_613', 0.3, 32998, 13509458, 33308]
+cell ['alibaba_733', 0.1, 13580, 5995934, 13675]
+cell ['alibaba_733', 0.3, 40740, 16505116, 40556]
+cell ['alibaba_479', 0.1, 5735, 2960421, 5762]
+cell ['alibaba_479', 0.3, 17205, 7398577, 17050]
+cell ['alibaba_189', 0.1, 19027, 8103575, 18904]
+cell ['alibaba_189', 0.3, 57083, 22828811, 57341]
+cell ['alibaba_427', 0.1, 6619, 3302473, 6672]
+cell ['alibaba_427', 0.3, 19859, 8425506, 19787]
+cell ['alibaba_129', 0.1, 9553, 4437743, 9459]
+cell ['alibaba_129', 0.3, 28661, 11831316, 28782]
+cell ['alibaba_243', 0.1, 4874, 2627270, 4882]
+cell ['alibaba_243', 0.3, 14622, 6399122, 14736]
+cell ['alibaba_293', 0.1, 18508, 7902755, 18392]
+cell ['alibaba_293', 0.3, 55525, 22225965, 55727]
+cell ['alibaba_250', 0.1, 20321, 8604270, 20263]
+cell ['alibaba_250', 0.3, 60965, 24330897, 61318]
+cell ['alibaba_512', 0.1, 10437, 4779795, 10438]
+cell ['alibaba_512', 0.3, 31312, 12857084, 31555]
+0 runs kept, 600 to do -> /home/kashie/Sem 5/research/real_systems/results/r20/r20/20261230T041618Z
+alibaba_127 0.1 static_lru 1 39.04% switches 0 slow 0/50
+alibaba_127 0.1 ledger5_from_lfu 1 39.18% switches 1 slow 0/50
+alibaba_127 0.1 static_lfu 1 39.76% switches 0 slow 0/50
+alibaba_127 0.3 static_lfu 1 25.85% switches 0 slow 0/50
+alibaba_127 0.3 ledger5_from_lfu 1 23.18% switches 1 slow 0/50
+alibaba_129 0.1 static_lfu 1 25.33% switches 0 slow 0/50
+alibaba_129 0.1 static_lru 1 24.24% switches 0 slow 0/50
+alibaba_127 0.3 static_lru 1 22.77% switches 0 slow 0/50
+alibaba_129 0.3 static_lfu 1 16.30% switches 0 slow 0/50
+alibaba_129 0.1 ledger5_from_lfu 1 24.18% switches 5 slow 0/50
+alibaba_129 0.3 ledger5_from_lfu 1 16.46% switches 4 slow 0/50
+alibaba_129 0.3 static_lru 1 16.46% switches 0 slow 0/50
+alibaba_165 0.1 static_lru 1 38.16% switches 0 slow 0/50
+alibaba_165 0.1 static_lfu 1 38.11% switches 0 slow 0/50
+alibaba_165 0.1 ledger5_from_lfu 1 38.35% switches 6 slow 0/50
+alibaba_165 0.3 static_lfu 1 25.92% switches 0 slow 0/50
+alibaba_165 0.3 ledger5_from_lfu 1 27.18% switches 2 slow 0/50
+alibaba_165 0.3 static_lru 1 30.29% switches 0 slow 0/50
+alibaba_180 0.1 static_lfu 1 38.85% switches 0 slow 0/50
+alibaba_180 0.1 static_lru 1 40.94% switches 0 slow 0/50
+alibaba_180 0.1 ledger5_from_lfu 1 38.92% switches 0 slow 0/50
+alibaba_189 0.1 static_lru 1 27.72% switches 0 slow 0/50
+alibaba_180 0.3 static_lru 1 29.04% switches 0 slow 0/50
+alibaba_180 0.3 ledger5_from_lfu 1 28.65% switches 1 slow 0/50
+alibaba_180 0.3 static_lfu 1 28.70% switches 0 slow 0/50
+alibaba_189 0.1 static_lfu 1 28.78% switches 0 slow 0/50
+alibaba_189 0.3 ledger5_from_lfu 1 21.98% switches 1 slow 0/50
+alibaba_189 0.1 ledger5_from_lfu 1 27.84% switches 1 slow 0/50
+alibaba_189 0.3 static_lfu 1 22.75% switches 0 slow 0/50
+alibaba_189 0.3 static_lru 1 21.45% switches 0 slow 0/50
+alibaba_243 0.1 ledger5_from_lfu 1 37.39% switches 0 slow 0/50
+alibaba_243 0.1 static_lfu 1 37.31% switches 0 slow 0/50
+alibaba_243 0.1 static_lru 1 40.37% switches 0 slow 0/50
+alibaba_243 0.3 static_lfu 1 29.20% switches 0 slow 0/50
+alibaba_243 0.3 static_lru 1 33.04% switches 0 slow 0/50
+alibaba_243 0.3 ledger5_from_lfu 1 29.07% switches 0 slow 0/50
+alibaba_250 0.1 ledger5_from_lfu 1 38.39% switches 4 slow 1/50
+alibaba_250 0.1 static_lru 1 39.35% switches 0 slow 0/50
+alibaba_250 0.1 static_lfu 1 37.20% switches 0 slow 0/50
+alibaba_250 0.3 ledger5_from_lfu 1 26.24% switches 0 slow 0/50
+alibaba_250 0.3 static_lru 1 31.08% switches 0 slow 0/50
+alibaba_250 0.3 static_lfu 1 26.84% switches 0 slow 0/50
+alibaba_293 0.1 ledger5_from_lfu 1 48.84% switches 1 slow 0/50
+alibaba_293 0.1 static_lfu 1 50.86% switches 0 slow 0/50
+alibaba_293 0.1 static_lru 1 48.57% switches 0 slow 0/50
+alibaba_293 0.3 static_lfu 1 24.80% switches 0 slow 0/50
+alibaba_293 0.3 static_lru 1 23.72% switches 0 slow 0/50
+alibaba_293 0.3 ledger5_from_lfu 1 24.31% switches 1 slow 0/50
+alibaba_295 0.1 ledger5_from_lfu 1 16.98% switches 1 slow 0/50
+alibaba_295 0.1 static_lfu 1 19.41% switches 0 slow 0/50
+alibaba_295 0.3 static_lfu 1 14.44% switches 0 slow 0/50
+alibaba_295 0.1 static_lru 1 16.82% switches 0 slow 0/50
+alibaba_295 0.3 static_lru 1 13.24% switches 0 slow 0/50
+alibaba_329 0.1 static_lru 1 31.24% switches 0 slow 0/50
+alibaba_295 0.3 ledger5_from_lfu 1 13.94% switches 1 slow 0/50
+alibaba_329 0.1 static_lfu 1 31.50% switches 0 slow 0/50
+alibaba_329 0.1 ledger5_from_lfu 1 31.10% switches 1 slow 0/50
+alibaba_329 0.3 static_lru 1 21.89% switches 0 slow 0/50
+alibaba_329 0.3 ledger5_from_lfu 1 22.43% switches 1 slow 0/50
+alibaba_329 0.3 static_lfu 1 23.68% switches 0 slow 0/50
+alibaba_346 0.1 static_lfu 1 69.43% switches 0 slow 0/50
+alibaba_346 0.1 static_lru 1 74.54% switches 0 slow 0/50
+alibaba_346 0.1 ledger5_from_lfu 1 69.41% switches 0 slow 0/50
+alibaba_346 0.3 ledger5_from_lfu 1 53.77% switches 0 slow 0/50
+alibaba_346 0.3 static_lru 1 63.99% switches 0 slow 0/50
+alibaba_346 0.3 static_lfu 1 53.71% switches 0 slow 0/50
+alibaba_427 0.1 static_lru 1 52.05% switches 0 slow 0/50
+alibaba_427 0.1 static_lfu 1 56.01% switches 0 slow 0/50
+alibaba_427 0.1 ledger5_from_lfu 1 52.13% switches 1 slow 0/50
+alibaba_427 0.3 static_lru 1 29.17% switches 0 slow 0/50
+alibaba_427 0.3 static_lfu 1 38.00% switches 0 slow 0/50
+alibaba_427 0.3 ledger5_from_lfu 1 29.43% switches 1 slow 0/50
+alibaba_479 0.1 static_lfu 1 24.68% switches 0 slow 0/50
+alibaba_479 0.1 ledger5_from_lfu 1 24.88% switches 0 slow 0/50
+alibaba_479 0.1 static_lru 1 28.42% switches 0 slow 0/50
+alibaba_479 0.3 static_lfu 1 16.10% switches 0 slow 0/50
+alibaba_479 0.3 ledger5_from_lfu 1 16.09% switches 0 slow 0/50
+alibaba_479 0.3 static_lru 1 18.35% switches 0 slow 0/50
+alibaba_496 0.1 static_lru 1 62.94% switches 0 slow 0/50
+alibaba_496 0.1 static_lfu 1 57.16% switches 0 slow 0/50
+alibaba_496 0.1 ledger5_from_lfu 1 57.41% switches 0 slow 0/50
+alibaba_496 0.3 ledger5_from_lfu 1 27.92% switches 1 slow 0/50
+alibaba_496 0.3 static_lru 1 29.32% switches 0 slow 0/50
+alibaba_496 0.3 static_lfu 1 27.42% switches 0 slow 0/50
+alibaba_503 0.1 ledger5_from_lfu 1 26.28% switches 3 slow 0/50
+alibaba_503 0.1 static_lfu 1 27.96% switches 0 slow 0/50
+alibaba_503 0.1 static_lru 1 26.28% switches 0 slow 0/50
+alibaba_503 0.3 ledger5_from_lfu 1 17.00% switches 1 slow 0/50
+alibaba_503 0.3 static_lru 1 16.43% switches 0 slow 0/50
+alibaba_503 0.3 static_lfu 1 18.20% switches 0 slow 0/50
+alibaba_512 0.1 static_lfu 1 22.46% switches 0 slow 0/50
+alibaba_512 0.1 static_lru 1 21.92% switches 0 slow 0/50
+alibaba_512 0.1 ledger5_from_lfu 1 21.96% switches 1 slow 0/50
+alibaba_512 0.3 static_lfu 1 15.26% switches 0 slow 0/50
+alibaba_512 0.3 static_lru 1 15.59% switches 0 slow 0/50
+alibaba_512 0.3 ledger5_from_lfu 1 15.32% switches 0 slow 0/50
+alibaba_545 0.1 static_lfu 1 44.56% switches 0 slow 0/50
+alibaba_545 0.1 static_lru 1 47.62% switches 0 slow 0/50
+alibaba_545 0.1 ledger5_from_lfu 1 44.38% switches 0 slow 0/50
+alibaba_545 0.3 static_lfu 1 30.82% switches 0 slow 0/50
+alibaba_545 0.3 static_lru 1 31.49% switches 0 slow 0/50
+alibaba_558 0.1 ledger5_from_lfu 1 32.55% switches 1 slow 0/50
+alibaba_545 0.3 ledger5_from_lfu 1 30.96% switches 1 slow 0/50
+alibaba_558 0.1 static_lru 1 32.47% switches 0 slow 0/50
+alibaba_558 0.1 static_lfu 1 32.60% switches 0 slow 0/50
+alibaba_558 0.3 static_lru 1 24.96% switches 0 slow 0/50
+alibaba_558 0.3 static_lfu 1 25.57% switches 0 slow 0/50
+alibaba_558 0.3 ledger5_from_lfu 1 25.13% switches 1 slow 0/50
+alibaba_58 0.1 static_lfu 1 40.88% switches 0 slow 0/50
+alibaba_58 0.1 static_lru 1 33.40% switches 0 slow 0/50
+alibaba_58 0.1 ledger5_from_lfu 1 33.88% switches 1 slow 0/50
+alibaba_58 0.3 ledger5_from_lfu 1 31.64% switches 1 slow 0/50
+alibaba_58 0.3 static_lfu 1 33.80% switches 0 slow 0/50
+alibaba_58 0.3 static_lru 1 30.67% switches 0 slow 0/50
+alibaba_613 0.1 ledger5_from_lfu 1 42.77% switches 1 slow 0/50
+alibaba_613 0.1 static_lfu 1 43.00% switches 0 slow 0/50
+alibaba_613 0.1 static_lru 1 42.63% switches 0 slow 0/50
+alibaba_613 0.3 ledger5_from_lfu 1 26.14% switches 1 slow 0/50
+alibaba_613 0.3 static_lfu 1 30.33% switches 0 slow 0/50
+alibaba_613 0.3 static_lru 1 25.85% switches 0 slow 0/50
+alibaba_686 0.1 ledger5_from_lfu 1 40.77% switches 0 slow 0/50
+alibaba_686 0.1 static_lfu 1 40.99% switches 0 slow 0/50
+alibaba_686 0.1 static_lru 1 41.98% switches 0 slow 0/50
+alibaba_686 0.3 ledger5_from_lfu 1 24.24% switches 1 slow 0/50
+alibaba_686 0.3 static_lfu 1 24.60% switches 0 slow 0/50
+alibaba_686 0.3 static_lru 1 24.03% switches 0 slow 0/50
+alibaba_714 0.1 static_lru 1 53.93% switches 0 slow 0/50
+alibaba_714 0.1 static_lfu 1 66.68% switches 0 slow 0/50
+alibaba_714 0.1 ledger5_from_lfu 1 55.42% switches 9 slow 0/50
+alibaba_714 0.3 static_lru 1 20.88% switches 0 slow 0/50
+alibaba_714 0.3 static_lfu 1 26.10% switches 0 slow 0/50
+alibaba_729 0.1 static_lfu 1 15.76% switches 0 slow 0/50
+alibaba_714 0.3 ledger5_from_lfu 1 21.68% switches 3 slow 0/50
+alibaba_729 0.1 ledger5_from_lfu 1 15.40% switches 3 slow 0/50
+alibaba_729 0.1 static_lru 1 15.38% switches 0 slow 0/50
+alibaba_729 0.3 ledger5_from_lfu 1 9.00% switches 1 slow 0/50
+alibaba_729 0.3 static_lfu 1 10.35% switches 0 slow 0/50
+alibaba_729 0.3 static_lru 1 8.83% switches 0 slow 0/50
+alibaba_733 0.1 ledger5_from_lfu 1 27.11% switches 1 slow 0/50
+alibaba_733 0.1 static_lfu 1 33.71% switches 0 slow 0/50
+alibaba_733 0.1 static_lru 1 26.42% switches 0 slow 0/50
+alibaba_733 0.3 static_lfu 1 18.06% switches 0 slow 0/50
+alibaba_733 0.3 static_lru 1 16.17% switches 0 slow 0/50
+alibaba_733 0.3 ledger5_from_lfu 1 16.75% switches 1 slow 0/50
+alibaba_753 0.1 static_lru 1 55.21% switches 0 slow 0/50
+alibaba_753 0.1 ledger5_from_lfu 1 52.94% switches 1 slow 0/50
+alibaba_753 0.3 static_lru 1 22.42% switches 0 slow 0/50
+alibaba_753 0.1 static_lfu 1 52.53% switches 0 slow 0/50
+alibaba_753 0.3 static_lfu 1 19.15% switches 0 slow 0/50
+alibaba_753 0.3 ledger5_from_lfu 1 19.15% switches 0 slow 0/50
+tencent_12507 0.1 static_lfu 1 24.76% switches 0 slow 0/50
+tencent_12507 0.1 ledger5_from_lfu 1 24.70% switches 0 slow 0/50
+tencent_12507 0.1 static_lru 1 26.09% switches 0 slow 0/50
+tencent_12507 0.3 static_lfu 1 17.77% switches 0 slow 0/50
+tencent_12507 0.3 static_lru 1 23.60% switches 0 slow 0/50
+tencent_12507 0.3 ledger5_from_lfu 1 18.73% switches 0 slow 0/50
+tencent_13223 0.1 ledger5_from_lfu 1 27.62% switches 1 slow 0/50
+tencent_13223 0.1 static_lfu 1 28.59% switches 0 slow 0/50
+tencent_13223 0.1 static_lru 1 27.51% switches 0 slow 0/50
+tencent_13223 0.3 ledger5_from_lfu 1 22.66% switches 1 slow 0/50
+tencent_13223 0.3 static_lfu 1 23.11% switches 0 slow 0/50
+tencent_13956 0.1 static_lru 1 31.53% switches 0 slow 0/50
+tencent_13223 0.3 static_lru 1 22.03% switches 0 slow 0/50
+tencent_13956 0.1 static_lfu 1 30.68% switches 0 slow 0/50
+tencent_13956 0.1 ledger5_from_lfu 1 30.71% switches 0 slow 0/50
+tencent_13956 0.3 ledger5_from_lfu 1 24.73% switches 0 slow 0/50
+tencent_13956 0.3 static_lfu 1 24.69% switches 0 slow 0/50
+tencent_13956 0.3 static_lru 1 25.56% switches 0 slow 0/50
+tencent_15653 0.1 static_lfu 1 22.90% switches 0 slow 0/50
+tencent_15653 0.1 static_lru 1 20.80% switches 0 slow 0/50
+tencent_15653 0.1 ledger5_from_lfu 1 20.98% switches 1 slow 0/50
+tencent_15653 0.3 static_lfu 1 16.82% switches 0 slow 0/50
+tencent_15653 0.3 static_lru 1 14.35% switches 0 slow 0/50
+tencent_15653 0.3 ledger5_from_lfu 1 14.81% switches 1 slow 0/50
+tencent_16066 0.1 static_lru 1 47.97% switches 0 slow 0/50
+tencent_16066 0.1 static_lfu 1 49.23% switches 0 slow 0/50
+tencent_16066 0.1 ledger5_from_lfu 1 48.07% switches 1 slow 0/50
+tencent_16066 0.3 static_lru 1 36.99% switches 0 slow 0/50
+tencent_16066 0.3 static_lfu 1 38.89% switches 0 slow 0/50
+tencent_16066 0.3 ledger5_from_lfu 1 37.18% switches 1 slow 0/50
+tencent_16688 0.1 static_lru 1 26.93% switches 0 slow 0/50
+tencent_16688 0.1 ledger5_from_lfu 1 26.92% switches 1 slow 0/50
+tencent_16688 0.1 static_lfu 1 27.16% switches 0 slow 0/50
+tencent_16688 0.3 static_lru 1 17.65% switches 0 slow 0/50
+tencent_16688 0.3 ledger5_from_lfu 1 18.11% switches 1 slow 0/50
+tencent_17810 0.1 static_lfu 1 23.27% switches 0 slow 0/50
+tencent_17810 0.1 static_lru 1 21.20% switches 0 slow 0/50
+tencent_16688 0.3 static_lfu 1 19.60% switches 0 slow 0/50
+tencent_17810 0.1 ledger5_from_lfu 1 21.29% switches 1 slow 0/50
+tencent_17810 0.3 static_lfu 1 17.00% switches 0 slow 0/50
+tencent_18141 0.1 static_lru 1 11.69% switches 0 slow 0/50
+tencent_17810 0.3 ledger5_from_lfu 1 14.88% switches 1 slow 0/50
+tencent_17810 0.3 static_lru 1 14.39% switches 0 slow 0/50
+tencent_18141 0.1 static_lfu 1 11.75% switches 0 slow 0/50
+tencent_18141 0.3 ledger5_from_lfu 1 8.96% switches 0 slow 0/50
+tencent_18141 0.1 ledger5_from_lfu 1 11.64% switches 4 slow 0/50
+tencent_18141 0.3 static_lfu 1 8.94% switches 0 slow 0/50
+tencent_18141 0.3 static_lru 1 10.51% switches 0 slow 0/50
+tencent_19056 0.1 ledger5_from_lfu 1 23.77% switches 2 slow 0/50
+tencent_19056 0.1 static_lru 1 24.16% switches 0 slow 0/50
+tencent_19056 0.1 static_lfu 1 23.97% switches 0 slow 0/50
+tencent_19056 0.3 static_lfu 1 17.68% switches 0 slow 0/50
+tencent_19056 0.3 ledger5_from_lfu 1 15.71% switches 1 slow 0/50
+tencent_19056 0.3 static_lru 1 15.23% switches 0 slow 0/50
+tencent_19618 0.1 ledger5_from_lfu 1 24.41% switches 1 slow 0/50
+tencent_19618 0.1 static_lru 1 24.57% switches 0 slow 0/50
+tencent_19618 0.1 static_lfu 1 24.96% switches 0 slow 0/50
+tencent_19618 0.3 static_lru 1 19.65% switches 0 slow 0/50
+tencent_19618 0.3 static_lfu 1 19.96% switches 0 slow 0/50
+tencent_19618 0.3 ledger5_from_lfu 1 19.97% switches 1 slow 0/50
+tencent_21371 0.1 static_lru 1 33.99% switches 0 slow 0/50
+tencent_21371 0.1 static_lfu 1 33.42% switches 0 slow 0/50
+tencent_21371 0.1 ledger5_from_lfu 1 33.37% switches 0 slow 0/50
+tencent_21371 0.3 static_lru 1 30.47% switches 0 slow 0/50
+tencent_21371 0.3 static_lfu 1 28.18% switches 0 slow 0/50
+tencent_22852 0.1 static_lru 1 38.55% switches 0 slow 0/50
+tencent_21371 0.3 ledger5_from_lfu 1 28.38% switches 0 slow 0/50
+tencent_22852 0.1 static_lfu 1 38.42% switches 0 slow 0/50
+tencent_22852 0.1 ledger5_from_lfu 1 38.36% switches 0 slow 0/50
+tencent_22852 0.3 static_lru 1 31.13% switches 0 slow 0/50
+tencent_22852 0.3 static_lfu 1 31.46% switches 0 slow 0/50
+tencent_22852 0.3 ledger5_from_lfu 1 31.35% switches 1 slow 0/50
+tencent_23257 0.1 ledger5_from_lfu 1 27.30% switches 3 slow 0/50
+tencent_23257 0.1 static_lru 1 27.51% switches 0 slow 0/50
+tencent_23257 0.1 static_lfu 1 27.54% switches 0 slow 0/50
+tencent_23257 0.3 static_lru 1 22.67% switches 0 slow 0/50
+tencent_23257 0.3 ledger5_from_lfu 1 22.43% switches 0 slow 0/50
+tencent_23257 0.3 static_lfu 1 22.45% switches 0 slow 0/50
+tencent_23322 0.1 ledger5_from_lfu 1 31.68% switches 2 slow 0/50
+tencent_23322 0.1 static_lru 1 32.10% switches 0 slow 0/50
+tencent_23322 0.3 ledger5_from_lfu 1 21.46% switches 1 slow 0/50
+tencent_23322 0.1 static_lfu 1 31.90% switches 0 slow 0/50
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/concurrent/futures/process.py", line 255, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "/home/kashie/Sem 5/research/real_systems/experiments/redis/r6.py", line 62, in job
+    rows, sw = rb.replay(
+               ~~~~~~~~~^
+        variant="stock" if static else cfg["patched_build"], run_dir=run_dir, name=f"{w}-{frac}-{cond}-{seed}",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        settings=dict(cfg["server"], maxmemory=mm, **({} if static else cfg["lru_translate"])), controller=ctl,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        window_keys=lambda i: ids[i * n:(i + 1) * n], n_windows=len(ids) // n, rate=s["rate_rps"], batch=cfg["batch"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        per_call=cfg["per_call"], value_bytes=cfg["value_bytes"])
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kashie/Sem 5/research/real_systems/experiments/redis/replay_batch.py", line 74, in replay
+    hits += sum(p.execute())
+                ~~~~~~~~~^^
+  File "/usr/lib/python3/dist-packages/redis/client.py", line 1609, in execute
+    return conn.retry.call_with_retry(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        lambda: execute(conn, stack, raise_on_error),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        lambda error: self._disconnect_raise_on_watching(conn, error),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3/dist-packages/redis/retry.py", line 105, in call_with_retry
+    return do()
+  File "/usr/lib/python3/dist-packages/redis/client.py", line 1610, in <lambda>
+    lambda: execute(conn, stack, raise_on_error),
+            ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/redis/client.py", line 1528, in _execute_pipeline
+    self.raise_first_error(commands, response)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/redis/client.py", line 1535, in raise_first_error
+    raise r
+  File "/usr/lib/python3/dist-packages/redis/client.py", line 1523, in _execute_pipeline
+    response.append(self.parse_response(connection, args[0], **options))
+                    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/redis/client.py", line 1546, in parse_response
+    result = Redis.parse_response(self, connection, command_name, **options)
+  File "/usr/lib/python3/dist-packages/redis/client.py", line 651, in parse_response
+    response = connection.read_response()
+  File "/usr/lib/python3/dist-packages/redis/connection.py", line 672, in read_response
+    raise response
+redis.exceptions.OutOfMemoryError: Command # 2 (EVALSHA db61cade1eabc81cea908e87ef2d6d0beabe67ba 20 k:79 k:79 k:80 k:81 k:82 k:83 k:83 k:84 k:85...) of pipeline caused error: command not allowed when used memory > 'maxmemory'. script: db61cade1eabc81cea908e87ef2d6d0beabe67ba, on @user_script:1.
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/kashie/Sem 5/research/real_systems/experiments/redis/r6.py", line 164, in <module>
+    main()
+    ~~~~^^
+  File "/home/kashie/Sem 5/research/real_systems/experiments/redis/r6.py", line 154, in main
+    r = fu.result()
+  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 447, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 396, in __get_result
+    raise self._exception
+redis.exceptions.OutOfMemoryError: Command # 2 (EVALSHA db61cade1eabc81cea908e87ef2d6d0beabe67ba 20 k:79 k:79 k:80 k:81 k:82 k:83 k:83 k:84 k:85...) of pipeline caused error: command not allowed when used memory > 'maxmemory'. script: db61cade1eabc81cea908e87ef2d6d0beabe67ba, on @user_script:1.

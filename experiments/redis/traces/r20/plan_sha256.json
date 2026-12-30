@@ -1,0 +1,9 @@
+{
+ "docs/PLAN_R20.md": "2fef40a7e1cf61ea731b56449bb6d492cb5a072413acb00952fe765ead2d37b9",
+ "experiments/redis/configs/r20.yaml": "a3d145d3b027611e1ca69217ae025b8fc904ed76e857147fb78b3213e78f1e0d",
+ "experiments/redis/r6.py": "ea33936615d6b83263e93bf21b87cd4189665377e41e40fdaba1c858816124f6",
+ "experiments/redis/r20.py": "40414d668ba0c0f5c6744803d966a8916b7ec150e8af5c0198140645ff885124",
+ "experiments/redis/ledger.py": "5feb3abdb1054d2f93d40af450103409203cb3f9a163cf48213cedd34ee9c2e9",
+ "experiments/redis/workloads/r20traces.py": "f4334586e03925b63d388c78aa9eeae7cb29a7b1d7b505aee33cd3a67a05bef0",
+ "experiments/redis/patches/r16-redis-translation-v6.diff": "5dc9657347cc625718fff75186cba63e007b938daacc8f79c6d045f4d4901769"
+}

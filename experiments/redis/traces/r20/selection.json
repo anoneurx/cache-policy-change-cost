@@ -1,0 +1,726 @@
+{
+ "rule": {
+  "first_requests": 1000000,
+  "max_distinct_per_request": 0.4,
+  "keep_per_source": 25,
+  "continues": "R8a"
+ },
+ "candidates": [
+  {
+   "trace": "tencent_24702",
+   "source": "tencent",
+   "file": "cache_dataset_oracleGeneral/2020_tencentBlock/100K/tencentBlock_24702.oracleGeneral.zst",
+   "requests": 77933,
+   "distinct": 19291,
+   "source_sha256": "d0af20a2843c2309ba55ac30757014e44d4d5b80d80c4cf0974e9c0624ffeee9",
+   "selected": false
+  },
+  {
+   "trace": "tencent_16855",
+   "source": "tencent",
+   "file": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_16855.oracleGeneral.zst",
+   "requests": 481523,
+   "distinct": 118819,
+   "source_sha256": "8b3c925786702f2c71724f4de599b19b3b7cd64fa25b2b30e2d041fe7399fb16",
+   "selected": false
+  },
+  {
+   "trace": "tencent_7109",
+   "source": "tencent",
+   "file": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_7109.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 155985,
+   "source_sha256": "16359b6f0809b26a53b151742bc5cde9e38e7d3c79f1412bca45b2eaccea9231",
+   "selected": true,
+   "npy_sha256": "b7f4411cb81f43b1b96bfc19c62cc6e8de20d92b896c4a93d65124e79efab092"
+  },
+  {
+   "trace": "tencent_9312",
+   "source": "tencent",
+   "file": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_9312.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 141653,
+   "source_sha256": "4d89bc37f85c870698ec39e36a1fe266fcb393b04325cac73f4467627fb312de",
+   "selected": true,
+   "npy_sha256": "5f99c989c6dba672f716e5479142ffc9544b4042a3cec88204801d5d3c115d31"
+  },
+  {
+   "trace": "tencent_13956",
+   "source": "tencent",
+   "file": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_13956.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 134243,
+   "source_sha256": "b2b3b49731c160e0e84ee64043cf32339194a769b6899abaa2da1f13d10c9aaf",
+   "selected": true,
+   "npy_sha256": "83804656d678e4b386c6414d3e1fa08f01c9b674c9a605017b2e2a0a981e624b"
+  },
+  {
+   "trace": "tencent_16066",
+   "source": "tencent",
+   "file": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_16066.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 210621,
+   "source_sha256": "880da4eb28a24e2fa3e4deb2a5743127693e457816df51a03cb7920a2f024fc2",
+   "selected": true,
+   "npy_sha256": "5179f01045b6047fe7b87fdd9f5be7c2f9fac59aa3b84bcb71bef3f082f042e5"
+  },
+  {
+   "trace": "tencent_25352",
+   "source": "tencent",
+   "file": "cache_dataset_oracleGeneral/2020_tencentBlock/1K/tencentBlock_25352.oracleGeneral.zst",
+   "requests": 54,
+   "distinct": 37,
+   "source_sha256": "4035ac9df019cdaab2e5f514671415f6de3ef9e7ab9f4a4565a8e1bd106a8190",
+   "selected": false
+  },
+  {
+   "trace": "tencent_24922",
+   "source": "tencent",
+   "file": "cache_dataset_oracleGeneral/2020_tencentBlock/100K/tencentBlock_24922.oracleGeneral.zst",
+   "requests": 121674,
+   "distinct": 12668,
+   "source_sha256": "82a450321044e0579fe3e4b56d4c268018f16a4a5ecd7f262995b29eff21df93",
+   "selected": false
+  },
+  {
+   "trace": "tencent_23257",
+   "source": "tencent",
+   "file": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_23257.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 163256,
+   "source_sha256": "e96a138dcf7e05d5627fcce07d3ba91736b690ad2513383f3d6960c9871beb6e",
+   "selected": true,
+   "npy_sha256": "9f0c261cebe61e4a7b2c810aa9e2d3590456d253685075daeb19bb31664b3737"
+  },
+  {
+   "trace": "tencent_12507",
+   "source": "tencent",
+   "file": "cache_dataset_oracleGeneral/2020_tencentBlock/100K/tencentBlock_12507.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 80679,
+   "source_sha256": "48957f946ee6f1d958ecaaae5899a9e2aa9649284dd21465b4d1c579ecdad296",
+   "selected": true,
+   "npy_sha256": "a5e3570214bbdad26cc61a214720ddee203f86f2717c8d98984bae7fb43c13ad"
+  },
+  {
+   "trace": "tencent_22852",
+   "source": "tencent",
+   "file": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_22852.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 190209,
+   "source_sha256": "d72157592ac93b3799a1654022e7435d84d39f12e69c1de2c72ef65e7b98eea2",
+   "selected": true,
+   "npy_sha256": "8ec0fe160fb7fd36bdd0289eeab95d88f7ae3718920a877e9daf87dd2656ec57"
+  },
+  {
+   "trace": "tencent_8155",
+   "source": "tencent",
+   "file": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_8155.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 143105,
+   "source_sha256": "da0a1ed23de33ad7bc3dd516666ff8dad0d0dd7574dac8042cffdaf335b8c856",
+   "selected": true,
+   "npy_sha256": "1d6666c2eefe98a0d80d52edafea062637902003e55708e79c4da077802d3b68"
+  },
+  {
+   "trace": "tencent_9227",
+   "source": "tencent",
+   "file": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_9227.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 56715,
+   "source_sha256": "ed132c3ab4e562356472c2710babf78ade0e3aac43aa0a8912df3cc0abaa0d00",
+   "selected": true,
+   "npy_sha256": "b299231be6e95a6c35a05f597e28a72651df6f13222b101610ec77332e7070d6"
+  },
+  {
+   "trace": "tencent_13223",
+   "source": "tencent",
+   "file": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_13223.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 179259,
+   "source_sha256": "4b672f250d1565469120ee8fe8b44d8a7f29587867973236af202376fc16e14d",
+   "selected": true,
+   "npy_sha256": "5b2f8934526c2561794fec2d56d6ebf302ac3b4ab77267dcd41a3008f37daa2b"
+  },
+  {
+   "trace": "tencent_19056",
+   "source": "tencent",
+   "file": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_19056.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 103713,
+   "source_sha256": "b61ff43fb08d1df6ba86239c84ff248ed6a49083ea46e7ee2a163ad05085b905",
+   "selected": true,
+   "npy_sha256": "08e21fc19077ef9368e649cb7ffb67b1cb993b8bdd6f9b7cc8ad16ebca94e88c"
+  },
+  {
+   "trace": "tencent_4937",
+   "source": "tencent",
+   "file": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_4937.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 189112,
+   "source_sha256": "f8bd0a741ce89b07f1c0362d13ce62eb53561617f2312095f90ffb3953b69996",
+   "selected": true,
+   "npy_sha256": "4e9a540a60e51bbc24b8d65908fed36747fa65cf0535fd7e6235f41a9913a21f"
+  },
+  {
+   "trace": "tencent_23286",
+   "source": "tencent",
+   "file": "cache_dataset_oracleGeneral/2020_tencentBlock/100K/tencentBlock_23286.oracleGeneral.zst",
+   "requests": 798579,
+   "distinct": 95112,
+   "source_sha256": "9959298353406ef2805a16919d271e8d87edd46d7b4b0562e29af51b46a10f87",
+   "selected": false
+  },
+  {
+   "trace": "tencent_17810",
+   "source": "tencent",
+   "file": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_17810.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 118057,
+   "source_sha256": "bdb058c0482ea62784b2d6c336b35c69f32759fe5209d8e3eebbb43702138d52",
+   "selected": true,
+   "npy_sha256": "9bf2bf2ae4a6c1bc00f705ea570f8e538f7b6a9b223e4bc4fa34546a9650a148"
+  },
+  {
+   "trace": "tencent_16688",
+   "source": "tencent",
+   "file": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_16688.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 120802,
+   "source_sha256": "13eaed45d2743471077355ff4d5a9ef094fd5ea2838ce09f80a13e0db4db25a4",
+   "selected": true,
+   "npy_sha256": "e8fd61e3951d09835e7e781b1666e74e7576bed6e27d97057220a45dc66f6aa5"
+  },
+  {
+   "trace": "tencent_8761",
+   "source": "tencent",
+   "file": "cache_dataset_oracleGeneral/2020_tencentBlock/100K/tencentBlock_8761.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 40746,
+   "source_sha256": "7ce5b3214c8c86576d607a62905fdd83f5feaa1db0ebbf103f07742a6774abb5",
+   "selected": true,
+   "npy_sha256": "d0c71a045ec14fa7ffe41d5e5e086622631d774994acc7fcfc568585c0681994"
+  },
+  {
+   "trace": "tencent_15653",
+   "source": "tencent",
+   "file": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_15653.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 120601,
+   "source_sha256": "077853ff7ab1325a7cf0673b25f23bebac5b797ecdf9d8e0f627fa1c2ae602e0",
+   "selected": true,
+   "npy_sha256": "cb111c54232155f92f246b2775d4c1f5df80cbda8e390f866713fafb00d6d344"
+  },
+  {
+   "trace": "tencent_2605",
+   "source": "tencent",
+   "file": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_2605.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 151403,
+   "source_sha256": "a20d89c7a3dfa4cfb84aef1344822f567ca86b31e4ba21b6931c84c6cbf4c9db",
+   "selected": true,
+   "npy_sha256": "41b20172fd169fde944727b8dc15ecf250ccd9e347bb3772fa5594e34282d1c6"
+  },
+  {
+   "trace": "tencent_23944",
+   "source": "tencent",
+   "file": "cache_dataset_oracleGeneral/2020_tencentBlock/1K/tencentBlock_23944.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 117,
+   "source_sha256": "e48c1052c7dd28f699087461dbbdcc7a8445ec5fa86a87723d552ce17c627985",
+   "selected": true,
+   "npy_sha256": "e618a42deead70f89ab83e700001a993d8ba10fa215d2676f6a6b386006dd09b"
+  },
+  {
+   "trace": "tencent_24877",
+   "source": "tencent",
+   "file": "cache_dataset_oracleGeneral/2020_tencentBlock/100K/tencentBlock_24877.oracleGeneral.zst",
+   "requests": 148959,
+   "distinct": 12517,
+   "source_sha256": "e459e4b419d6b773814157d5f9d17325c4d99f628a2aed8c677cd3233d3ddd44",
+   "selected": false
+  },
+  {
+   "trace": "tencent_9046",
+   "source": "tencent",
+   "file": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_9046.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 347722,
+   "source_sha256": "5f1ab900bca6fc6c8eb3d8c3ee5421a756032e0b9f7ded760947d2f1a144b248",
+   "selected": true,
+   "npy_sha256": "f12305918b32d30cb9da2a763b49e3044c32c363f9cebd3fc57dcbf929cfe214"
+  },
+  {
+   "trace": "tencent_7400",
+   "source": "tencent",
+   "file": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_7400.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 74569,
+   "source_sha256": "b7e99cfedbd571a16eafa4d4d2ead7862b3e6242152cbb6ff7150c403a18a4a9",
+   "selected": true,
+   "npy_sha256": "fc0cab847677c9deddff11684e91ec7ecbf0b9cacea3079b66928a66716d71cc"
+  },
+  {
+   "trace": "tencent_19618",
+   "source": "tencent",
+   "file": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_19618.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 138883,
+   "source_sha256": "ea1233ec3b842c42a474bce078bae72666f164d52350eda972267b120e026c44",
+   "selected": true,
+   "npy_sha256": "ad18ef55528ef06c5026a38b40129073953a06eb7f2a3365d4b97387b5bac0ba"
+  },
+  {
+   "trace": "tencent_21371",
+   "source": "tencent",
+   "file": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_21371.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 139623,
+   "source_sha256": "4cfe030cca5afac097c0e714c5c522cbec20da8421ab766f6df5b37ae2a2dbe9",
+   "selected": true,
+   "npy_sha256": "b73407ef588ee8037e2b782150ab9bf27f3d360c56ee4ba85cf35d6754fe7e1e"
+  },
+  {
+   "trace": "tencent_23322",
+   "source": "tencent",
+   "file": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_23322.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 124993,
+   "source_sha256": "d7468c0f91c9d5192cfbf2356789b2a245004f1271af820413ac1d53ec20ca27",
+   "selected": true,
+   "npy_sha256": "14dee2f748775d4be74b16352aa9edc336ee027e98376b47d9408a40dc174d1e"
+  },
+  {
+   "trace": "tencent_4980",
+   "source": "tencent",
+   "file": "cache_dataset_oracleGeneral/2020_tencentBlock/1M/tencentBlock_4980.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 117637,
+   "source_sha256": "c8f2cecbcce23fec16823ed6a3a4db0b1448b441629458d7d8ffb3f1f64a7772",
+   "selected": true,
+   "npy_sha256": "477f284519944d9083a9596a7c7d82b93c1c6febad9da07f9fef2cf9198ee5b6"
+  },
+  {
+   "trace": "tencent_18141",
+   "source": "tencent",
+   "file": "cache_dataset_oracleGeneral/2020_tencentBlock/100K/tencentBlock_18141.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 31261,
+   "source_sha256": "1eeb5717798a0df36860cfaa2913ba5ae77afb6ca5c226d70bebe8ace3a013fe",
+   "selected": true,
+   "npy_sha256": "d02fd6e0a717c693493630fb17da4763621568bab95a15dec5fe2adaa93accf4"
+  },
+  {
+   "trace": "alibaba_180",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_180.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 68387,
+   "source_sha256": "7f73cd1d9dbcf771d279a9c49881c3eed818cd51124b9534fa1eec3cc80b5ad3",
+   "selected": true,
+   "npy_sha256": "6848d01ff06a4f838dd5889a195b36bd3fd979d83cbbc48425c01fc793212969"
+  },
+  {
+   "trace": "alibaba_58",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_58.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 303444,
+   "source_sha256": "a280629e41865972a0ddf4b5215f48bb2ad5f6c1a128116d5a6374a293fa1e97",
+   "selected": true,
+   "npy_sha256": "8a315ba67d510af34e0d59ac78868031adab0a8c28b97d71bd6e15a593ca1a9f"
+  },
+  {
+   "trace": "alibaba_225",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_225.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 533302,
+   "source_sha256": "f754b531d7c1b88617caf5443e8595ea518a0c306882d3aa26fc42dace485585",
+   "selected": false
+  },
+  {
+   "trace": "alibaba_863",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/10K/alibabaBlock_863.oracleGeneral.zst",
+   "requests": 7427,
+   "distinct": 7261,
+   "source_sha256": "ef0fe3e85e09ca589dc5665cbc8dab98f258f61387d8e5cac1c00b1456322cd7",
+   "selected": false
+  },
+  {
+   "trace": "alibaba_346",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_346.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 46462,
+   "source_sha256": "eab8602862bf7e14651676aeb55c32b2a84fdf80181f0dd8213027fd031a3b8c",
+   "selected": true,
+   "npy_sha256": "7972f5735a64546ddda2edb6b9da88befa99c0d858a3ab27a1adf7239476d0c7"
+  },
+  {
+   "trace": "alibaba_582",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_582.oracleGeneral.zst",
+   "requests": 531541,
+   "distinct": 49306,
+   "source_sha256": "90e533c1e8727c6dd0bea8c723fa21512b4664dcc80a0bb4b16f6514dd314203",
+   "selected": false
+  },
+  {
+   "trace": "alibaba_187",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_187.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 744267,
+   "source_sha256": "24da3cf46e487ffc03ffea6cceee2382793a3a5492f7e709b16e63c504a4e7f2",
+   "selected": false
+  },
+  {
+   "trace": "alibaba_165",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_165.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 191600,
+   "source_sha256": "5e089f04d3f98cb9a3e6b435edd09ce957a8e48334776a0eabc2de4fc86cf336",
+   "selected": true,
+   "npy_sha256": "c0b22eb7a8f08708f1f7c7d0aaedafb9ed4fd72c6e44636eed9a6cffc77752b5"
+  },
+  {
+   "trace": "alibaba_545",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_545.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 74228,
+   "source_sha256": "229de6eb47b019665b72dda8f86ec5c13dc799167871c2e38e946f8244e100c7",
+   "selected": true,
+   "npy_sha256": "dc86b9b8958f7fed3ed264571497a1a649651a7f0f94424ef3d76adbd82dcfef"
+  },
+  {
+   "trace": "alibaba_729",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_729.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 36965,
+   "source_sha256": "d689b15a57deae3e32520c613d0ed0bb5880ad8bdb548927155eeee2a3898d2d",
+   "selected": true,
+   "npy_sha256": "b56e693c4a2813bd5417b9a27a95e51459cd4b68f02a9a787f1bc337705facaf"
+  },
+  {
+   "trace": "alibaba_753",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_753.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 197951,
+   "source_sha256": "783e704e906e7315316dcabed5878539497d486d82a808897eb7e0821e1e3342",
+   "selected": true,
+   "npy_sha256": "f06882a837d9b8939aefe496d5593779cebe9fbf6860228e50efed373ecda1b7"
+  },
+  {
+   "trace": "alibaba_714",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_714.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 167446,
+   "source_sha256": "73667b6740fede031882b20236e1e7cefcc20e5672931009bc4a3de2cf6b1ba4",
+   "selected": true,
+   "npy_sha256": "54a72ec8830753a5c80c21aed68095b9fe661f4668ff0007eb4b2b50a8d63a29"
+  },
+  {
+   "trace": "alibaba_496",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_496.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 93759,
+   "source_sha256": "5e552047e43c35d36d3a5e00dd4753863e281384c8afe45df2dc524864dc3566",
+   "selected": true,
+   "npy_sha256": "14139e704d4927e134d26c3f4f3f71c1f26ca1eec14db1a8172ef1e3ce0bd05e"
+  },
+  {
+   "trace": "alibaba_127",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_127.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 100653,
+   "source_sha256": "3a146ab1faa04b2f31c6a71bcfb6a3b99a31098b565daa47b54fdd6c8c5d207f",
+   "selected": true,
+   "npy_sha256": "c92be0fbbb9dc1f1c008573796154a625af1e1bf404996029ce53272e8db4324"
+  },
+  {
+   "trace": "alibaba_18",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_18.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 746444,
+   "source_sha256": "a6db61096e257030378215a536baa0fa25e932f50eeef5aca8b7ed5cef7e2aba",
+   "selected": false
+  },
+  {
+   "trace": "alibaba_490",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_490.oracleGeneral.zst",
+   "requests": 462558,
+   "distinct": 45263,
+   "source_sha256": "b8d34c8c8bb81632670b693488dbf4a21725c748c340517916115f8501c6d563",
+   "selected": false
+  },
+  {
+   "trace": "alibaba_686",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_686.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 92522,
+   "source_sha256": "4d2a6651a30cffd073385e1f90d88d8d5ca52d86443d1b4679ef42e79ed70108",
+   "selected": true,
+   "npy_sha256": "0aa6b16299225bb782b7921426334429a69a12d757139e513a7fec5869935aa2"
+  },
+  {
+   "trace": "alibaba_61",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_61.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 748256,
+   "source_sha256": "ea57c93b37d52807ed0af9f8d3d13fdca7fae5f035b05f01ac8f4533298e7ea2",
+   "selected": false
+  },
+  {
+   "trace": "alibaba_422",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_422.oracleGeneral.zst",
+   "requests": 404115,
+   "distinct": 41730,
+   "source_sha256": "c22e6cd776a505b9302e928760d1299b8bc2154299ad951091d5a357fc83e9b8",
+   "selected": false
+  },
+  {
+   "trace": "alibaba_558",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_558.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 106037,
+   "source_sha256": "8619e493f5fcf6cd33b4eaa69eb082737a40014a2fd7fb42604bf45cbdfe3810",
+   "selected": true,
+   "npy_sha256": "012ecd397216af143af934d28ea0c9b3d9c1dff39cdc24a0986bcdf594920d97"
+  },
+  {
+   "trace": "alibaba_960",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_960.oracleGeneral.zst",
+   "requests": 27449,
+   "distinct": 22685,
+   "source_sha256": "1be7f264db1484f18dacf70173cd95459d386d9d985f7a5f7f96514dd45f9e5c",
+   "selected": false
+  },
+  {
+   "trace": "alibaba_155",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_155.oracleGeneral.zst",
+   "requests": 933605,
+   "distinct": 114476,
+   "source_sha256": "fed4048c94ae1b57068ec3b356033a3111339bd711ee7284391efd23c8aca571",
+   "selected": false
+  },
+  {
+   "trace": "alibaba_329",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_329.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 122850,
+   "source_sha256": "516eff35c2f75721295c0d4c9ad480f9de7200d34daf09dc9532b95b4069af86",
+   "selected": true,
+   "npy_sha256": "c071f930d95d4c743f95ac173c7ac11c12d6e0d0a15702e8a90449c82942a6fb"
+  },
+  {
+   "trace": "alibaba_503",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_503.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 121486,
+   "source_sha256": "ff8eff8166392c155e58a5811e9cb68d656233a87e0b6a5e977bb2f89e5fc302",
+   "selected": true,
+   "npy_sha256": "b53244cbced10cbe933445fa1f9fa379d9400055c097a64c50d91418fdc1cb84"
+  },
+  {
+   "trace": "alibaba_295",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_295.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 113840,
+   "source_sha256": "4bf2dd50d52465699a0448e19c44617efc9590b62de1ad2f88e5a8fefa7a4b6c",
+   "selected": true,
+   "npy_sha256": "b3c4c3c9c6ebfc29b89129efcc2106cf2902d529b35e65332e5720dc40018b47"
+  },
+  {
+   "trace": "alibaba_924",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_924.oracleGeneral.zst",
+   "requests": 32517,
+   "distinct": 27765,
+   "source_sha256": "249ec6c13bebf30d498b49ac10ca4e4d216492e3cf8c208843911f4e64a4d9e6",
+   "selected": false
+  },
+  {
+   "trace": "alibaba_185",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_185.oracleGeneral.zst",
+   "requests": 764345,
+   "distinct": 44480,
+   "source_sha256": "c5f9293cbdcef3929bde8a7f0313f55687bb838249df7306b2d89c438e148641",
+   "selected": false
+  },
+  {
+   "trace": "alibaba_613",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_613.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 109995,
+   "source_sha256": "d81d62656328cd3d75cbd9790f90388d9c4d11a8a7d7c132178fc38854603b4e",
+   "selected": true,
+   "npy_sha256": "a48626a53f37b64d00150c7fdc4be4255e3b19a03b2d9f2590cc8f03f92515f9"
+  },
+  {
+   "trace": "alibaba_47",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_47.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 754755,
+   "source_sha256": "1e0792848afcf4ddf80572ae2a668f94facf16144eead66508fdb9c2dac3f9f0",
+   "selected": false
+  },
+  {
+   "trace": "alibaba_938",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_938.oracleGeneral.zst",
+   "requests": 117498,
+   "distinct": 47063,
+   "source_sha256": "95a71d740cae212bae7f2d469a8d6eacb91cc4596abc45d04390f8c760feb25f",
+   "selected": false
+  },
+  {
+   "trace": "alibaba_733",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_733.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 135801,
+   "source_sha256": "c951a2162e0b63687d5905b3d94b1e582c9d0dbb8749b99028aefd8376dc48ae",
+   "selected": true,
+   "npy_sha256": "384926105d106520b84225916c65fffc77be77a454f0788f52b445bdd2955006"
+  },
+  {
+   "trace": "alibaba_479",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_479.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 57352,
+   "source_sha256": "2cf1634e9fafde9ead2a214e1747a6cf0e5d485c853b5cef9bd7a7071cf4e2e8",
+   "selected": true,
+   "npy_sha256": "40e771ddafa6ca793d2699e6a774c7c4f812fbda92942373a4f86765327fd2e2"
+  },
+  {
+   "trace": "alibaba_986",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_986.oracleGeneral.zst",
+   "requests": 49726,
+   "distinct": 34082,
+   "source_sha256": "0f77d9ed5a490948c7d26d466f96f33c71b6a46fe5a575f3bf8449fe0f6ba72c",
+   "selected": false
+  },
+  {
+   "trace": "alibaba_189",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_189.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 190278,
+   "source_sha256": "90811e0f7efd9a5a08e4fce2b6fb4021fe5c0f9b3583b6c16420daa2a9ce3e7a",
+   "selected": true,
+   "npy_sha256": "ea84873bd57a3f10ec4812464d377223cb9397e2521d1e79aad45f58ce09edba"
+  },
+  {
+   "trace": "alibaba_427",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_427.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 66199,
+   "source_sha256": "ba191168ac538c5855e4e5293243b1dac959167a9f14e68b320275d6dbf96ed0",
+   "selected": true,
+   "npy_sha256": "f0587da1eeb1b6181188795a3d0fad072cf4222362330c758f23d1007e1a9ed2"
+  },
+  {
+   "trace": "alibaba_786",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_786.oracleGeneral.zst",
+   "requests": 281673,
+   "distinct": 51600,
+   "source_sha256": "86a3c961b75b937f649cf93b94ecdac638d2657f5921feddffa377f368ea120d",
+   "selected": false
+  },
+  {
+   "trace": "alibaba_581",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_581.oracleGeneral.zst",
+   "requests": 454584,
+   "distinct": 43674,
+   "source_sha256": "21b0c625a0955235e815c20adfdba7525cc4c86bcc9746fd06de1d15ba7e2e40",
+   "selected": false
+  },
+  {
+   "trace": "alibaba_129",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_129.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 95539,
+   "source_sha256": "53e9f16bd38ada787da5f75a0fb5a5741448f98caf57fc2b68a5d69e029fa201",
+   "selected": true,
+   "npy_sha256": "244a49e28f5a3d718c9c815080dacec993710acc69c47275a0d221f0e009b25c"
+  },
+  {
+   "trace": "alibaba_243",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_243.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 48742,
+   "source_sha256": "25a9c4a966cd811ad1348bac8c90fb9f2242f51da28b96930d87c40356b792bd",
+   "selected": true,
+   "npy_sha256": "ea1c59d327e8383985d654110bb81bc2e8f51f00117926050aee4ca60d1aad84"
+  },
+  {
+   "trace": "alibaba_629",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/100K/alibabaBlock_629.oracleGeneral.zst",
+   "requests": 569561,
+   "distinct": 51584,
+   "source_sha256": "4fbbd6341f65df9d5539ab78ba1dffe60ee1dfaa0cc60235a8bdf00e1b092ff5",
+   "selected": false
+  },
+  {
+   "trace": "alibaba_293",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/alibabaBlock_293.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 185084,
+   "source_sha256": "6101ddbbadfbb7369bc4f5279a0de773d777ddccf92f52b9a64c982a44a1b8f1",
+   "selected": true,
+   "npy_sha256": "9d97d375eb7b99ac3ade12432a6d9b0bdb8a9fb2930509b470c0e1fb2ef4a2cd"
+  },
+  {
+   "trace": "alibaba_250",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_250.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 203219,
+   "source_sha256": "c248884f0fb8f8975bd6350bf29d96a1b20753e1b9bb3e3992e137eb7333bd06",
+   "selected": true,
+   "npy_sha256": "f3b1bcfcaea2ec003ba014aca88ddf67a71adf2b327cb76771389e22bba203c2"
+  },
+  {
+   "trace": "alibaba_512",
+   "source": "alibaba",
+   "file": "cache_dataset_oracleGeneral/2020_alibabaBlock/1M/alibabaBlock_512.oracleGeneral.zst",
+   "requests": 1000000,
+   "distinct": 104375,
+   "source_sha256": "f7b3a11685ad1bffc5eddeafead33186d84fcd4eb221acdef0787a69f4336097",
+   "selected": true,
+   "npy_sha256": "e32f62cbb0559e743c1fa512e3f74b97124da55e2b2917ddb24f23bc0ede2261"
+  }
+ ]
+}

@@ -1,6 +1,10 @@
 experiments/redis/downloads/
 experiments/redis/build/
-experiments/redis/traces/
+experiments/redis/traces/**
+!experiments/redis/traces/*/
+!experiments/redis/traces/r[78]/selection.json
+!experiments/redis/traces/r20/*.json*
+*.so
 experiments/kernel/downloads/
 experiments/kernel/build/out/
 experiments/kernel/images/

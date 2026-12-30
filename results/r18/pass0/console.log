@@ -1,0 +1,71 @@
+c[?7l[2J[0mSeaBIOS (version 1.17.0-debian-1.17.0-1)
+Booting from ROM...
+Probing EDD (edd=off to disable)... oc[?7l[2JKERNEL 7.1.5+kali-amd64 thp=[always] madvise never
+CELL rep=0 mib=0 ra=128 from=y cached=7964
+RES mode=folios folios=2489 pages=2489 o0=2489
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.000464
+CELL rep=0 mib=0 ra=128 from=n cached=7944
+RES mode=folios folios=2460 pages=2460 o0=2460
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.000799
+CELL rep=0 mib=4096 ra=128 from=y cached=4202244
+RES mode=folios folios=35261 pages=1051030 o0=2486 o2=8 o4=2 o5=32765
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.002902
+CELL rep=0 mib=4096 ra=128 from=n cached=4202116
+RES mode=folios folios=35260 pages=1051029 o0=2485 o2=8 o4=2 o5=32765
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.002828
+CELL rep=0 mib=256 ra=128 from=y cached=270084
+RES mode=folios folios=4549 pages=68029 o0=2493 o2=8 o4=2 o5=2046
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.001040
+CELL rep=0 mib=256 ra=128 from=n cached=270212
+RES mode=folios folios=4549 pages=68029 o0=2493 o2=8 o4=2 o5=2046
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.001434
+CELL rep=0 mib=1024 ra=128 from=y cached=1056516
+RES mode=folios folios=10693 pages=264637 o0=2493 o2=8 o4=2 o5=8190
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.001740
+CELL rep=0 mib=1024 ra=128 from=n cached=1056516
+RES mode=folios folios=10694 pages=264638 o0=2494 o2=8 o4=2 o5=8190
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.002503
+CELL rep=0 mib=512 ra=0 from=y cached=532168
+RES mode=folios folios=133515 pages=133515 o0=133515
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.008613
+CELL rep=0 mib=512 ra=0 from=n cached=532188
+RES mode=folios folios=133493 pages=133493 o0=133493
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.026793
+CELL rep=0 mib=2048 ra=128 from=y cached=2105220
+RES mode=folios folios=18887 pages=526783 o0=2495 o2=8 o4=2 o5=16382
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.005523
+CELL rep=0 mib=2048 ra=128 from=n cached=2105220
+RES mode=folios folios=18887 pages=526783 o0=2495 o2=8 o4=2 o5=16382
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.004448
+CELL rep=0 mib=4096 ra=0 from=y cached=4202152
+RES mode=folios folios=1050993 pages=1050993 o0=1050993
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.067548
+CELL rep=0 mib=4096 ra=0 from=n cached=4202220
+RES mode=folios folios=1051015 pages=1051015 o0=1051015
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.071086
+CELL rep=0 mib=1024 ra=0 from=y cached=1056512
+RES mode=folios folios=264584 pages=264584 o0=264584
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.020088
+CELL rep=0 mib=1024 ra=0 from=n cached=1056384
+RES mode=folios folios=264595 pages=264595 o0=264595
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.021981
+CELL rep=0 mib=2048 ra=0 from=y cached=2105080
+RES mode=folios folios=526712 pages=526712 o0=526712
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.066317
+CELL rep=0 mib=2048 ra=0 from=n cached=2105080
+RES mode=folios folios=526713 pages=526713 o0=526713
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.038299
+CELL rep=0 mib=256 ra=0 from=y cached=269976
+RES mode=folios folios=67973 pages=67973 o0=67973
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.012122
+CELL rep=0 mib=256 ra=0 from=n cached=269988
+RES mode=folios folios=67983 pages=67983 o0=67983
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.014999
+CELL rep=0 mib=512 ra=128 from=y cached=532356
+RES mode=folios folios=6598 pages=133566 o0=2494 o2=8 o4=2 o5=4094
+RES mode=toggle value=n before=1 after=0 elapsed_s=0.001043
+CELL rep=0 mib=512 ra=128 from=n cached=532356
+RES mode=folios folios=6599 pages=133567 o0=2495 o2=8 o4=2 o5=4094
+RES mode=toggle value=y before=0 after=1 elapsed_s=0.001289
+ALLDONE
+[  463.263793] reboot: Power down

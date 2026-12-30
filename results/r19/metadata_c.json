@@ -1,0 +1,60 @@
+{
+  "builds": {
+    "patched6": {
+      "build_dir": "/home/kashie/Sem 5/research/real_systems/experiments/redis/build/patched6",
+      "patch_sha256": "5dc9657347cc625718fff75186cba63e007b938daacc8f79c6d045f4d4901769",
+      "redis_server_binary_sha256": "cf45dfee205a90d9e552c167a40fbc0eec640f47a5bb664c6a5a62b9939f2216",
+      "redis_server_version": "Redis server v=8.0.6 sha=902d88d9:0 malloc=jemalloc-5.3.0 bits=64 build=5be051b2b0040ec4",
+      "tarball_sha256": "6d0a9913887a4972536f9da226f1575859c34d86354129163260a5f9c6bd4229"
+    },
+    "prfix": {
+      "build_dir": "/home/kashie/Sem 5/research/real_systems/experiments/redis/build/prfix",
+      "patch_sha256": "d7a14a4216a533bf1d4eead2696093bcbab2380412843122b996658b54a4fcf6",
+      "redis_server_binary_sha256": "9aa27c81cfc4b0bc4eb334e6870a2b442f77c4ff53a4bf76677dbd220e15b1c3",
+      "redis_server_version": "Redis server v=8.0.6 sha=902d88d9:0 malloc=jemalloc-5.3.0 bits=64 build=be0183fab13b1c9f",
+      "tarball_sha256": "6d0a9913887a4972536f9da226f1575859c34d86354129163260a5f9c6bd4229"
+    },
+    "stock": {
+      "build_dir": "/home/kashie/Sem 5/research/real_systems/experiments/redis/build/stock",
+      "patch_sha256": null,
+      "redis_server_binary_sha256": "c6d1aee82c0e54aeeb0697509f6cf1901a10978b59c5af1c89dbc70fd1d3f6ad",
+      "redis_server_version": "Redis server v=8.0.6 sha=902d88d9:0 malloc=jemalloc-5.3.0 bits=64 build=1c76d9e8ec03d5a",
+      "tarball_sha256": "6d0a9913887a4972536f9da226f1575859c34d86354129163260a5f9c6bd4229"
+    }
+  },
+  "command_line": "'/home/kashie/Sem 5/research/real_systems/experiments/redis/r19.py' c",
+  "cpu_count": 8,
+  "cpu_model": "AMD Ryzen 5 3500U with Radeon Vega Mobile Gfx",
+  "cwd": "/home/kashie/Sem 5/research/real_systems",
+  "host": "edge-01",
+  "host_kernel": "7.1.5+kali-amd64",
+  "mem_total_kib": 30680848,
+  "python": "3.14.7 (main, Sep 13 2026, 08:30:29) [GCC 16.2.0]",
+  "python_packages": {
+    "PyYAML": "6.0.3",
+    "numpy": "2.4.6",
+    "redis": "6.4.0",
+    "scipy": "1.17.1"
+  },
+  "repo_commit": "902d88d9b93207022cc6fcf23570282c4402bfd2",
+  "repo_dirty_stat": "M .zenodo.json\n D CHANGELOG_AGENT.md\n D ISSUE_BOARD.md\n D PATH_A_STUDY_PROTOCOL.md\n D PLANTED_CONTROL_SPEC.md\n D PLANTED_CONTROL_V2_SPEC.md\n D PLANTED_CONTROL_V3_SPEC.md\n D PLANTED_CONTROL_V4_SPEC.md\n D PLAN_FROZEN_RUN.md\n D PREREGISTRATION_HOLDOUT.md\n D PREREG_ADDENDUM_REALSYSTEM.md\n D PREREG_C1_PUBLISHED_SWITCHING.md\n D PREREG_CONFIRMATION2.md\n D PREREG_INDEPENDENT_SOURCE.md\n D PREREG_INDEPENDENT_SOURCE2.md\n D PREREG_PUBLISHED_ADAPTIVE.md\n D README_SIMULATION.md\n D REEVALUATION_REPORT.md\n D REPRODUCIBILITY.md\n D RESEARCH_ROADMAP.md\n D REVIEW_Q1_AUDIT.md\n D REVISION_PLAN.md\n D STATUS.md\n D STATUS_REPORT.md\n D VERSION_CHECK.md\n D WORKLOG.md\n D \"When Does Policy Switching Beat the Best Static Policy - A Reproducible Headroom Study.pdf\"\n D acm_tos_submission_bundle.zip\n D drift-gating-reproducibility-study.pdf\n D environment.md\n D fig_phase1_rankability.png\n D fig_phase2_frontier.png\n M real_systems/experiments/redis/build.sh\n M real_systems/experiments/redis/r6.py\n D submission/Cluster_Computing_Springer/CC_LaTeX_source.zip\n D submission/Cluster_Computing_Springer/CC_cover_letter.pdf\n D submission/Cluster_Computing_Springer/CC_manuscript.pdf\n D submission/Cluster_Computing_Springer/ESM_1.pdf\n D submission/Cluster_Computing_Springer/Fig1.pdf\n D submission/Cluster_Computing_Springer/cover_letter.md\n D submission/Cluster_Computing_Springer/source/cc_manuscript.bbl\n D submission/Cluster_Computing_Springer/source/cc_manuscript.tex\n D submission/Cluster_Computing_Springer/source/figs/Fig1.pdf\n D submission/Cluster_Computing_Springer/source/make_cc.py\n D submission/Cluster_Computing_Springer/source/make_cover_letter.py\n D submission/Cluster_Computing_Springer/source/references.bib\n D submission/Cluster_Computing_Springer/source/sn-jnl.cls\n D submission/Cluster_Computing_Springer/source/sn-mathphys-num.bst\n D submission/HAP_paper_with_supplement_for_review.pdf\n D submission/JSA_Elsevier/JSA_manuscript.pdf\n D submission/JSA_Elsevier/JSA_supplementary_material.pdf\n D submission/JSA_Elsevier/cover_letter.md\n D submission/JSA_Elsevier/source/elsarticle-num.bst\n D submission/JSA_Elsevier/source/elsarticle.cls\n D submission/JSA_Elsevier/source/figs/fig_replay_direction.pdf\n D submission/JSA_Elsevier/source/jsa_manuscript.tex\n D submission/JSA_Elsevier/source/make_cover_letter.py\n D submission/JSA_Elsevier/source/make_jsa.py\n D submission/JSA_Elsevier/source/make_jsa_supplement.py\n D submission/JSA_Elsevier/source/references.bib\n D submission/cover_letter.md\n D submission/tos/cover_letter.md\n D submission/tpds/HAP_TPDS_manuscript.pdf\n D submission/tpds/HAP_TPDS_source.zip\n D submission/tpds/HAP_TPDS_supplement.pdf\n D submission/tpds/cover_letter.md\n D supervisor_review_bundle.zip\n?? \"author guidance/\"\n?? drift_gating_latex_source/main_pomacs.bbl\n?? drift_gating_latex_source/main_pomacs.blg\n?? drift_gating_latex_source/main_pomacs.pdf\n?? drift_gating_latex_source/main_tos.bbl\n?? drift_gating_latex_source/main_tos.blg\n?? drift_gating_latex_source/main_tos.pdf\n?? drift_gating_latex_source/make_tos.py\n?? drift_gating_latex_source/make_tos_bib.py\n?? drift_gating_latex_source/references_tos.bib\n?? real_systems/docs/PLAN_R14.md\n?? real_systems/docs/PLAN_R16.md\n?? real_systems/docs/PLAN_R17.md\n?? real_systems/docs/PLAN_R19.md\n?? real_systems/docs/PLAN_R20.md\n?? real_systems/experiments/kernel/folio/\n?? real_systems/experiments/redis/configs/r20.yaml\n?? real_systems/experiments/redis/patches/r14-redis-translation-v5.diff\n?? real_systems/experiments/redis/patches/r14-valkey-translation-v2.diff\n?? real_systems/experiments/redis/patches/r16-redis-pr15479-backport.diff\n?? real_systems/experiments/redis/patches/r16-redis-translation-v6.diff\n?? real_systems/experiments/redis/patches/r19-redis-translation-v7.diff\n?? real_systems/experiments/redis/r14.py\n?? real_systems/experiments/redis/r16.py\n?? real_systems/experiments/redis/r17.py\n?? real_systems/experiments/redis/r17_table.py\n?? real_systems/experiments/redis/r19.py\n?? real_systems/experiments/redis/r20.py\n?? real_systems/experiments/redis/workloads/r20traces.py\n?? real_systems/experiments/resume_r14.sh\n?? real_systems/experiments/run_r17.sh\n?? real_systems/experiments/run_r19_r20.sh\n?? real_systems/results/r14/\n?? real_systems/results/r16/\n?? real_systems/results/r17/\n?? real_systems/results/r18/\n?? real_systems/results/r19/\n?? real_systems/results/r19_design/\n?? real_systems/results/r20/\n?? real_systems/results/smoke/r16/\n?? real_systems/results/smoke/r17/\n?? real_systems/tests/test_r14_patches.py\n?? real_systems/tests/test_r16_patches.py\n?? real_systems/tests/test_r19_patches.py\n?? reports/strengthening_plan_2026-12-18.md\n?? reproduction/c1_broaden/wak_broaden\n?? reproduction/holdout/result/\n?? reproduction/redis_study/redis_replay\n?? src/ghost_migration_study\n?? submission/IEEE_TC/\n?? submission/IEEE_TC_Handover/\n?? submission/JSA_Focused/\n?? submission/JSA_Merged/\n?? supplement/supplement_anon.pdf\n?? supplement/supplement_anon.tex\n?? supplement/supplement_cc.pdf\n?? supplement/supplement_jiir.pdf\n?? supplement/supplement_jiir.tex\n?? supplement/supplement_jsa.pdf\n?? supplement/supplement_pe.pdf\n?? supplement/supplement_pe.tex",
+  "seeds": [
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009,
+    5010
+  ],
+  "sha256": {
+    "docs/PLAN_R19.md": "9c21a63dd3384f3bb7d63eaf8dddec0bdc7000f34885c885ad2006dcb3e5ba77",
+    "experiments/redis/patches/r16-redis-pr15479-backport.diff": "d7a14a4216a533bf1d4eead2696093bcbab2380412843122b996658b54a4fcf6",
+    "experiments/redis/patches/r16-redis-translation-v6.diff": "5dc9657347cc625718fff75186cba63e007b938daacc8f79c6d045f4d4901769",
+    "experiments/redis/r19.py": "89987dbc86c5657dbf89838b2ff584c321d5a65d770bcbcd3aba0ceed4298fc9"
+  },
+  "utc_start": "2026-12-30T06:55:56+00:00"
+}

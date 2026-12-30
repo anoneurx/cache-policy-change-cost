@@ -1,0 +1,17 @@
+# R20: the R8a controller, unchanged, on 50 further traces (docs/PLAN_R20.md). Fixed before the download.
+seeds: [1, 2]
+value_bytes: 256
+patched_build: patched6
+lru_translate: {lru-translate: lazy, lru-translate-max: 5}
+server: {hz: 10, maxmemory-samples: 5, lfu-log-factor: 10, lfu-decay-time: 1}
+batch: 200
+per_call: 20
+ledger5: {sample: 8, price: 0.05}
+warmup_windows: 5
+sets:
+  r20:
+    rate_rps: 20000
+    window_requests: 20000
+    cache_fractions: [0.1, 0.3]
+    parallel_runs: 5
+    conditions: [static_lru, static_lfu, ledger5_from_lfu]
